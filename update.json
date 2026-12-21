@@ -1,1 +1,1 @@
-{"versionCode":190,"versionName":"2.0.88","notes":"Rollback to 86 performance build; 87 Home focus crash fix pending.","apk":"https://github.com/Crapblaster/Total-Tv/raw/main/TotalIPTVTVPlayer.apk"}
+{"versionCode":191,"versionName":"2.0.89","notes":"Rescue: never trapped on empty Live TV/Guide; opening screen waits for data, falls back Home with menu; Back from empty screen goes Home.","apk":"https://github.com/Crapblaster/Total-Tv/raw/main/TotalIPTVTVPlayer.apk"}
