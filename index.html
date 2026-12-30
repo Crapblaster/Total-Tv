@@ -36,7 +36,7 @@
     background:linear-gradient(180deg,var(--gold2),var(--gold));
     box-shadow:0 10px 32px rgba(245,185,33,.4),0 0 0 2px rgba(255,211,77,.55);
     font-weight:900;font-size:clamp(1.05rem,3.8vw,1.28rem);line-height:1.2}
-  .btn-download small{font-size:.84rem;font-weight:700;color:#4a3800}
+  .btn-download small{font-size:1.05rem;font-weight:700;color:#4a3800}
   .btn-download small.price{margin-top:6px;padding-top:7px;border-top:1px solid rgba(74,56,0,.35);
     font-size:.8rem;font-weight:800;color:#231a00}
   .download-note{color:var(--muted);font-size:.92rem;margin:12px auto 0;max-width:560px}
@@ -63,7 +63,7 @@
   .btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231a00;
     box-shadow:0 8px 28px rgba(245,185,33,.35)}
   .btn-ghost{background:rgba(47,139,255,.12);color:var(--ink);border-color:var(--line)}
-  .hero-note{color:var(--faint);font-size:.92rem;margin-top:14px}
+  .hero-note{color:var(--faint);font-size:1.2rem;font-weight:700;margin-top:14px}
   /* ---------- feature tour video ---------- */
   .teaser{max-width:880px;margin:18px auto 0}
   .teaser .frame{background:#01030c;border:1px solid #233a7d;border-radius:20px;padding:12px;
@@ -196,8 +196,8 @@
 
 <header class="hero wrap">
   <div class="download-top">
+    <p style="margin:0 0 14px;padding:14px 16px;border:2px solid var(--gold);border-radius:14px;background:rgba(245,185,33,.16);font-size:1.15rem;font-weight:800;line-height:1.35">📱 Download not starting? You may be inside Reddit or Facebook. Tap the <strong>⋮ menu</strong> and choose <strong>“Open in browser”</strong> or <strong>“Open in Chrome”</strong>, then tap Download again.</p>
     <a class="btn-download dl" href="https://is.gd/Kxknhw" target="_blank" rel="noopener">⬇ Download Free Version (Android)<small>Version 2.0.265 · Free: 1 source, full player, no recording</small><small class="price">Premium $24.95 USD (EU: approx €21.95) one-time · up to 5 devices</small></a>
-    <a class="btn-buy" href="#how">🔓 Buy Premium Now — $24.95 one-time<small>Unlimited sources + guide recording · up to 5 devices · Venmo @CrapBlaster1</small></a>
     <p class="update-note"><strong>Already have the app and didn't upgrade yet?</strong> You'll still get a prompt to get the new version when you open the app. Accept it and it installs right over the top — your playlists and unlock stay. <strong>Never uninstall first.</strong> No prompt showing? Download above and install over the top instead.</p>
     <p class="download-note">For <strong>Android phone, Android TV &amp; Firestick</strong>. When prompted, allow install from your browser. Updates install over the top — <strong>never uninstall</strong> (that wipes your playlists).</p>
     <p class="dl-status" id="dlStatus" role="status" hidden>⬇ <strong>Download opening…</strong> Watch your notification shade — the APK file should appear there, then tap it to install. Nothing happening? You may be inside Facebook's built-in browser, which blocks app downloads: tap the <strong>⋮ menu</strong> at the top and choose <strong>“Open in Chrome”</strong> (or “Open in browser”), then tap Download again.</p>
@@ -417,6 +417,10 @@
       <p>No. Free stays free with one source and the full player, including backup &amp; restore. Premium adds unlimited sources and guide recording.</p></details>
   </div>
 </section>
+
+<div class="wrap" style="margin:28px auto">
+    <a class="btn-buy" href="#how">🔓 Buy Premium Now — $24.95 one-time<small>Unlimited sources + guide recording · up to 5 devices · Venmo @CrapBlaster1</small></a>
+</div>
 
 <footer>
   <p class="credit">Total IPTV TV Player</p>
